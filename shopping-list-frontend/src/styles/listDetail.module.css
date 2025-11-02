@@ -1,0 +1,157 @@
+.container {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #f9fafb;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.h1 {
+  font-size: 1.8rem;
+  color: #1e3a8a;
+  margin-bottom: 1rem;
+}
+
+.meta {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+  color: #2563eb;
+}
+
+.itemsList {
+  list-style: none;
+  padding: 0;
+}
+
+.item {
+  background: white;
+  margin-bottom: 0.6rem;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.2s;
+}
+
+.item:hover {
+  background: #f1f5f9;
+}
+
+.archived {
+  text-decoration: line-through;
+  color: #6b7280;
+  background: #e2e8f0;
+}
+
+.buttons button {
+  margin-left: 0.5rem;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.3rem 0.6rem;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background 0.2s;
+}
+
+.buttons button:hover {
+  background: #1e40af;
+}
+
+.addButton {
+  margin-top: 1rem;
+  background: #10b981;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.addButton:hover {
+  background: #059669;
+}
+
+
+
+.membersList {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 10px;
+}
+
+.memberItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 6px 10px;
+  margin: 5px 0;
+}
+
+.addMemberBtn {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.removeMemberBtn {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.removeMemberBtn:hover {
+  background-color: #d32f2f;
+}
+
+.headerGroup {
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    gap: 10px; 
+}
+
+.h1 {
+    font-size: 2rem;
+    color: #1e40af;
+    text-align: center;
+    margin: 0; 
+}
+
+.renameBtn {
+    background: none;
+    border: none;
+    color: #2563eb;
+    cursor: pointer;
+    font-size: 1.2rem;
+    padding: 0;
+    transition: color 0.2s;
+}
+
+.renameBtn:hover {
+    color: #1e40af;
+}
+

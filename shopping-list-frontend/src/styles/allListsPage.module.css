@@ -1,0 +1,66 @@
+.lists-screen {
+  background-color: #c6eae6d6;
+  border: 2px solid #c5e73b;
+  border-radius: 12px;
+  padding: 2rem;
+  width: 80vw;
+  margin: 2rem auto;
+  text-align: center;
+  height: 80vh;
+  overflow-y:  auto;
+}
+
+.h1{
+    font-size: 2rem;
+    color: #1e40af;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.section{
+    background: white;
+    padding: 0.4rem 1rem;
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+
+}
+
+.h2{
+    font-size: 1.4rem;
+    color: #2563eb;
+    margin-bottom: 1rem;
+    border-radius: 1px solid #e5e7eb;
+    padding-bottom: 0.5rem;
+    text-align: left;
+}
+
+.list-card{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f1f5f9;
+    padding: 0.75rem 1rem;
+    margin-bottom: 0.6rem;
+    border-radius: 8px;
+    transition: background 0.2s ease;
+    cursor: pointer;
+    text-decoration: none;
+
+}
+
+.list-card:hover {
+    background-color: #e0f2fe;
+}
+
+.list-name {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.list-items {
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+

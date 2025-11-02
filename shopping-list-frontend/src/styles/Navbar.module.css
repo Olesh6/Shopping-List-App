@@ -1,0 +1,41 @@
+.navbar {
+
+  width: 100%;
+  height: 4.5rem;
+  background-color: #343a40;
+
+  display: flex;
+  justify-content: flex-end; 
+  align-items: center;
+  padding: 0rem 0.5rem;
+  box-sizing: border-box;
+}
+
+
+
+.signIn-button { 
+  background-color: #0056b3;
+  color: white; 
+  border: none; 
+  border-radius: 20px; 
+  padding: 0.5rem 1.1rem;
+  margin: 1rem;
+  font-size: 1.1rem; 
+  font-weight: 500; 
+  cursor: pointer; 
+  transition: background-color 0.1s ease, transform 0.2s ease; 
+  box-shadow: 0 4px 10px rgba(0, 123, 255, 0.3); 
+  outline: none; 
+}
+
+
+.signIn-button:hover {
+  background-color: #0056b3; 
+  transform: translateY(-2px); 
+}
+
+.signIn-button:active {
+  background-color: #004085; 
+  transform: translateY(0); 
+  box-shadow: 0 2px 5px rgba(0, 123, 255, 0.4); 
+}
